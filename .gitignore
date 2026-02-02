@@ -1,0 +1,12 @@
+# Robot Framework output files
+*.html
+*.xml
+*.png
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Driver files
+*.exe
+LICENSE.chromedriver
